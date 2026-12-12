@@ -1,4 +1,12 @@
-## BTU Scheduler Daemon
+## BTU Scheduler Daemon (retired)
+
+> **This Rust scheduler is retired, and no longer maintained.** Use the Python scheduler instead:
+> **[btu_scheduler_py](https://github.com/Datahenge/btu_scheduler_py)**. It's the scheduler for
+> [BTU](https://github.com/Datahenge/btu) since version 15, and supports a webserver mode with no
+> database or Redis access.
+>
+> Current documentation: [btu.datahenge.com](https://btu.datahenge.com/). This repository is kept
+> for reference, including [why BTU exists](docs/why_the_btu.md).
 
 ### Purpose
 The purpose of this program is to create a Linux [daemon](https://en.wikipedia.org/wiki/Daemon_(computing)) that:
